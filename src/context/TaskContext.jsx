@@ -10,7 +10,7 @@ export function TaskContextProvider (props){
     function createTask(task){
         setTasks([...tasks, {
          title : task.title,
-         id: tasks.length,
+         id: crypto.randomUUID(),
          description: task.description
         }]) 
        }
